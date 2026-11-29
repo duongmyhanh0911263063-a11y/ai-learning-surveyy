@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI QUEST – Khám phá hành trình AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
+
+  <header class="topbar">
+    <div class="logo">✦ AI QUEST</div>
+    <div class="top-label">YOUR LEARNING JOURNEY</div>
+  </header>
+
+  <main>
+    <section id="welcome-screen" class="screen active">
+      <div class="welcome-card">
+        <div class="orbit">✦</div>
+        <p class="eyebrow">A JOURNEY INTO THE AI ERA</p>
+        <h1>KHÁM PHÁ<br><span>THẾ GIỚI AI</span></h1>
+        <p class="intro">
+          Một hành trình khám phá cách bạn nhìn nhận và sử dụng
+          trí tuệ nhân tạo trong học tập.
+        </p>
+
+        <div class="welcome-stats">
+          <div><strong>02</strong><span>NHIỆM VỤ</span></div>
+          <div><strong>20</strong><span>CÂU HỎI</span></div>
+          <div><strong>200</strong><span>XP TỐI ĐA</span></div>
+        </div>
+
+        <button id="start-button" class="primary-button">
+          BẮT ĐẦU HÀNH TRÌNH <span>→</span>
+        </button>
+
+        <p class="small-note">
+          Chọn phương án sát nhất với suy nghĩ và thói quen thực tế của bạn.
+        </p>
+      </div>
+    </section>
+
+    <section id="quiz-screen" class="screen">
+      <div class="game-top">
+        <div>
+          <p class="eyebrow" id="mission-number">MISSION 01</p>
+          <h2 id="stage-title">KỲ VỌNG VÀO AI</h2>
+        </div>
+        <div class="xp-box">✦ <span id="xp">0</span> XP</div>
+      </div>
+
+      <div class="progress-info">
+        <span id="question-count">CÂU 1 / 20</span>
+        <span id="progress-percent">5%</span>
+      </div>
+
+      <div class="progress-track">
+        <div id="progress-fill"></div>
+      </div>
+
+      <div class="question-card" id="question-card">
+        <div class="question-number" id="question-number">QUESTION 01</div>
+        <h3 id="question-text"></h3>
+        <div id="answers" class="answers"></div>
+        <div id="feedback" class="feedback"></div>
+      </div>
+
+      <div class="quiz-bottom">
+        <span>✦ Hãy chọn một đáp án phù hợp nhất</span>
+        <button id="next-button" class="primary-button" disabled>
+          CÂU TIẾP THEO →
+        </button>
+      </div>
+    </section>
+
+    <section id="result-screen" class="screen">
+      <div class="result-heading">
+        <p class="eyebrow">MISSION COMPLETED</p>
+        <h1>HÀNH TRÌNH<br><span>HOÀN TẤT!</span></h1>
+        <p class="intro">
+          Dưới đây là kết quả tổng hợp từ lựa chọn của bạn.
+        </p>
+      </div>
+
+      <div class="final-xp">✦ <span id="final-xp">0</span> XP EARNED</div>
+
+      <div class="result-grid">
+        <article class="result-card">
+          <p class="eyebrow">MISSION 01</p>
+          <h2>Kỳ vọng vào AI</h2>
+          <div class="score"><span id="score-one">0</span><small>/40</small></div>
+          <h3 id="level-one"></h3>
+          <p id="description-one"></p>
+        </article>
+
+        <article class="result-card">
+          <p class="eyebrow">MISSION 02</p>
+          <h2>Phụ thuộc vào AI</h2>
+          <div class="score"><span id="score-two">0</span><small>/40</small></div>
+          <h3 id="level-two"></h3>
+          <p id="description-two"></p>
+        </article>
+      </div>
+
+      <article class="combined-card">
+        <p class="eyebrow">YOUR AI PROFILE</p>
+        <h2>Kết quả kết hợp</h2>
+        <p id="combined-result"></p>
+      </article>
+
+      <button id="restart-button" class="primary-button">
+        CHƠI LẠI TỪ ĐẦU ↻
+      </button>
+
+      <p class="small-note">Cảm ơn bạn đã hoàn thành khảo sát!</p>
+    </section>
+  </main>
+
+  <div id="xp-float" class="xp-float">+10 XP</div>
+
+  <footer>AI QUEST © 2026 · LEARN SMARTER, THINK DEEPER</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
