@@ -1,0 +1,369 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #6759d8;
+    --primary-dark: #5143bd;
+    --background: #f5f5fb;
+    --text: #24243a;
+    --muted: #77778d;
+    --border: #e9e8f2;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Be Vietnam Pro', Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 35px 18px;
+}
+
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    background: white;
+    min-height: 85vh;
+    border-radius: 25px;
+    padding: 30px 45px;
+    box-shadow: 0 15px 50px rgba(48, 42, 100, 0.07);
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--border);
+}
+
+.brand {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.brand span {
+    color: var(--primary);
+}
+
+.tag, .eyebrow, .hero-label {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.screen {
+    display: none;
+    flex: 1;
+}
+
+.screen.active {
+    display: block;
+}
+
+#intro-screen {
+    display: none;
+}
+
+#intro-screen.active {
+    display: flex;
+    align-items: center;
+}
+
+.hero {
+    padding: 65px 15px 45px;
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 55px);
+    line-height: 1.25;
+    letter-spacing: -2px;
+    margin: 22px 0;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.hero > p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 560px;
+}
+
+.info-row {
+    display: flex;
+    gap: 45px;
+    margin: 35px 0;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.info-item strong {
+    font-size: 25px;
+    color: var(--primary);
+}
+
+.info-item span {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.primary-btn {
+    border: none;
+    border-radius: 12px;
+    padding: 15px 25px;
+    background: var(--primary);
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.primary-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.primary-btn:disabled {
+    background: #c9c6e9;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.primary-btn span {
+    margin-left: 15px;
+}
+
+.note {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+.quiz-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 45px;
+}
+
+.quiz-heading h2 {
+    font-size: 22px;
+    margin-top: 10px;
+}
+
+.question-count {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.progress-track {
+    width: 100%;
+    height: 7px;
+    background: #eeeef6;
+    border-radius: 20px;
+    margin: 28px 0 40px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background: var(--primary);
+    border-radius: 20px;
+    transition: width 0.3s;
+}
+
+.question-number {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.question-area h3 {
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.option {
+    width: 100%;
+    padding: 17px;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    background: white;
+    text-align: left;
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--text);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.option:hover {
+    border-color: var(--primary);
+    background: #faf9ff;
+}
+
+.option.selected {
+    border: 2px solid var(--primary);
+    background: #f3f1ff;
+}
+
+.option strong {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: #f0eff9;
+    color: var(--primary);
+    margin-right: 12px;
+}
+
+.option.selected strong {
+    background: var(--primary);
+    color: white;
+}
+
+.quiz-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+}
+
+.secondary-btn {
+    border: 1px solid var(--border);
+    background: white;
+    border-radius: 12px;
+    padding: 14px 20px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.result-heading {
+    text-align: center;
+    padding: 45px 0 25px;
+}
+
+.result-heading h2 {
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.result-heading p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.result-card {
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    margin-bottom: 15px;
+}
+
+.result-card h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.result-score {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.result-card p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--muted);
+    margin-top: 10px;
+}
+
+#restart-btn {
+    margin: 25px 0;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    margin-top: 30px;
+    color: #a0a0b0;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        padding: 22px;
+        min-height: 95vh;
+        border-radius: 18px;
+    }
+
+    .hero {
+        padding: 45px 0;
+    }
+
+    .info-row {
+        gap: 22px;
+    }
+
+    .quiz-heading h2 {
+        font-size: 17px;
+    }
+
+    .question-area h3 {
+        font-size: 16px;
+    }
+
+    .option {
+        font-size: 12px;
+        padding: 13px;
+    }
+
+    .footer {
+        font-size: 8px;
+    }
+}

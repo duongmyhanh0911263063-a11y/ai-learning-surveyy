@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Learning – Khám phá cách bạn học cùng AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="topbar">
+            <div class="brand">AI <span>LEARNING</span></div>
+            <div class="tag">YOUR LEARNING JOURNEY</div>
+        </header>
+
+        <section id="intro-screen" class="screen active">
+            <div class="hero">
+                <div class="hero-label">KHẢO SÁT TRẢI NGHIỆM HỌC TẬP</div>
+                <h1>Khám phá cách bạn<br><span>học cùng AI.</span></h1>
+                <p>
+                    Một hành trình nhỏ để hiểu rõ hơn về kỳ vọng,
+                    thói quen và mức độ sử dụng trí tuệ nhân tạo
+                    trong học tập của bạn.
+                </p>
+                <div class="info-row">
+                    <div class="info-item">
+                        <strong>20</strong>
+                        <span>Câu hỏi</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>02</strong>
+                        <span>Bộ khảo sát</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>01</strong>
+                        <span>Lựa chọn mỗi câu</span>
+                    </div>
+                </div>
+                <button id="start-btn" class="primary-btn">
+                    Bắt đầu khảo sát <span>→</span>
+                </button>
+                <p class="note">
+                    Không có đáp án đúng hay sai. Hãy chọn phương án
+                    sát nhất với suy nghĩ và thói quen thực tế của bạn.
+                </p>
+            </div>
+        </section>
+
+        <section id="quiz-screen" class="screen">
+            <div class="quiz-heading">
+                <div>
+                    <span id="set-label" class="eyebrow">BỘ 1</span>
+                    <h2 id="set-title">Tâm lý kỳ vọng vào AI</h2>
+                </div>
+                <div id="question-count" class="question-count">01 / 20</div>
+            </div>
+
+            <div class="progress-track">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+
+            <div class="question-area">
+                <div id="question-number" class="question-number">
+                    CÂU HỎI 01
+                </div>
+                <h3 id="question-text"></h3>
+                <div id="options-list" class="options-list"></div>
+            </div>
+
+            <div class="quiz-footer">
+                <button id="back-btn" class="secondary-btn">
+                    ← Quay lại
+                </button>
+                <button id="next-btn" class="primary-btn" disabled>
+                    Tiếp theo →
+                </button>
+            </div>
+        </section>
+
+        <section id="result-screen" class="screen">
+            <div class="result-heading">
+                <span class="eyebrow">HOÀN THÀNH HÀNH TRÌNH</span>
+                <h2>Kết quả của bạn</h2>
+                <p>Đây là kết quả dựa trên những lựa chọn bạn vừa thực hiện.</p>
+            </div>
+
+            <div id="result-content"></div>
+
+            <p class="note">
+                Kết quả chỉ mang tính tham khảo trong khuôn khổ khảo sát,
+                không phải đánh giá hay chẩn đoán cá nhân.
+            </p>
+
+            <button id="restart-btn" class="primary-btn">
+                Làm lại khảo sát ↻
+            </button>
+        </section>
+
+        <footer class="footer">
+            <span>AI LEARNING SURVEY</span>
+            <span>LEARN · THINK · EXPLORE</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
